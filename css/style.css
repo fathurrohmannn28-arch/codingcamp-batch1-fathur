@@ -1,0 +1,233 @@
+/* Step 10: Please only put only 1 css for the entirety of the project */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+main {
+    padding: 20px;
+}
+
+h2 {
+    color: #333;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #4CAF50; /* A color to make it stand out */
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #333;
+    padding: 8px 15px;
+    display: block;
+}
+
+.navbar ul li a:hover {
+    background-color: #eee;
+}
+
+/* --- Welcome Section --- */
+.welcome-section {
+    padding: 40px 0;
+    text-align: left;
+}
+
+.welcome-section h1 {
+    font-size: 2em;
+    color: #000;
+}
+
+/* --- Banner Placeholder --- */
+.banner-placeholder {
+    width: 100%;
+    height: 300px; /* Reduced height from mockup for screen size */
+    background-color: #ddd;
+    border: 1px solid #aaa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+/* --- Headquarter Section --- */
+.headquarter-section {
+    padding: 20px 0;
+    text-align: center;
+}
+
+.headquarters-list {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 30px;
+}
+
+.hq-item {
+    text-align: center;
+}
+
+.hq-circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid #333;
+    margin-bottom: 10px;
+    background-color: #f9f9f9;
+}
+
+/* --- Message Us Section --- */
+.message-us-section {
+    padding: 20px 0;
+}
+
+.message-content {
+    display: flex;
+    gap: 40px;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+}
+
+form {
+    flex: 1;
+    padding-right: 20px;
+    border-right: 1px solid #eee;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group textarea {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box; /* Important for full width */
+}
+
+.radio-group {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.radio-group label {
+    font-weight: normal;
+    margin-bottom: 0;
+    margin-left: 5px;
+}
+
+.radio-group input[type="radio"] {
+    width: auto;
+}
+
+#submit-button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#submit-button:hover {
+    background-color: #45a049;
+}
+
+.submission-output {
+    flex: 1;
+    background-color: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #eee;
+}
+
+.submission-output h3 {
+    margin-top: 0;
+    color: #4CAF50;
+}
+
+#output-data p {
+    margin: 5px 0;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    font-size: 0.8em;
+    margin-top: 20px;
+}
+
+/* --- Step 6: Implement Responsive Design --- */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .navbar nav ul {
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+
+    .navbar ul li a {
+        padding: 5px 15px;
+    }
+
+    .headquarters-list {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .message-content {
+        flex-direction: column;
+    }
+
+    form {
+        border-right: none;
+        padding-right: 0;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+    }
+}
